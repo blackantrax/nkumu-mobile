@@ -5,7 +5,6 @@ export default {
     version: '1.1.0',
     orientation: 'portrait',
     scheme: 'nkumu',
-    newArchEnabled: true,
 
     // Splash screen
     splash: {
@@ -14,7 +13,7 @@ export default {
       resizeMode: 'contain',
     },
 
-    // Icons (add actual icon files before store submission)
+    // App icons can be replaced with final artwork before store submission
     icon: './assets/icon.png',
     userInterfaceStyle: 'dark',
 
@@ -22,10 +21,7 @@ export default {
       supportsTablet: false,
       bundleIdentifier: 'com.nkumu.music',
       buildNumber: '1',
-      infoPlist: {
-        UIBackgroundModes: ['audio'],
-        NSMicrophoneUsageDescription: 'NKUMU utilise le microphone pour la reconnaissance vocale.',
-      },
+
     },
 
     android: {
@@ -35,29 +31,9 @@ export default {
         foregroundImage: './assets/adaptive-icon.png',
         backgroundColor: '#0A0A0A',
       },
-      permissions: ['android.permission.READ_EXTERNAL_STORAGE'],
     },
 
-    plugins: [
-      'expo-router',
-      'expo-secure-store',
-      [
-        'expo-av',
-        {
-          microphonePermission: false,
-        },
-      ],
-      [
-        'expo-build-properties',
-        {
-          android: {
-            // Enable 16 KB page size alignment (required for Android 15+ devices)
-            enableProguardInReleaseBuilds: false,
-            extraProguardRules: '',
-          },
-        },
-      ],
-    ],
+    plugins: ['expo-router', 'expo-secure-store'],
 
     extra: {
       apiUrl: process.env.API_URL || 'https://api.nkumu.com',

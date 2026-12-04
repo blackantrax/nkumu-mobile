@@ -3,6 +3,6 @@ import { COLORS } from '../../src/constants/colors';
 
 export default function AuthLayout() {
   return (
-    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: COLORS.bg } }} />
+    <Stack id="nkumu-auth" screenOptions={{ headerShown: false, contentStyle: { backgroundColor: COLORS.bg } }} />
   );
 }

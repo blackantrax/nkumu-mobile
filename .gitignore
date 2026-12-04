@@ -8,3 +8,10 @@ web-build/
 *.key
 *.mobileprovision
 *.orig.*
+
+# EAS and local configuration must not be committed to the public repository.
+google-service-account.json
+*.keystore
+.env
+.env.*
+!.env.example

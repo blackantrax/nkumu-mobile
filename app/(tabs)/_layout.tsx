@@ -19,7 +19,7 @@ export default function TabsLayout() {
 
   return (
     <View style={styles.root}>
-      <Tabs
+      <Tabs id="nkumu-tabs"
         screenOptions={{
           headerShown: false,
           tabBarStyle: styles.tabBar,
